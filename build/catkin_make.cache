@@ -1,0 +1,2 @@
+gaze_bot
+-DCATKIN_DEVEL_PREFIX=/home/amartya1309/catkin_ws/devel -DCMAKE_INSTALL_PREFIX=/home/amartya1309/catkin_ws/install -G Unix Makefiles

@@ -1,0 +1,8 @@
+prefix=/home/amartya1309/catkin_ws/devel
+
+Name: gaze_bot
+Description: Description of gaze_bot
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,9 @@
+<launch>
+  <!-- Load URDF properly using xacro -->
+  <param name="robot_description" command="$(find xacro)/xacro '$(find gaze_bot)/urdf/minibot.xacro'"/>
+  
+  <node name="spawn_urdf" pkg="gazebo_ros" type="spawn_model"
+        args="-param robot_description -urdf -model minibot -x 0 -y 0 -z 0.15"
+        output="screen"/>
+</launch>
+
